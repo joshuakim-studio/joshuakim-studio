@@ -1,4 +1,4 @@
-# Chanwoo (Joshua) Kim
+# Joshua Kim
 
 **Product Designer · Internal Tools & Workflows** | Southern California
 
@@ -10,9 +10,9 @@ Daily production automation and human-in-the-loop tools (Python, HTML/CSS, JavaS
 
 ## Featured work
 
-- **[SomaSpace](https://github.com/cksdn2059/SomaSpace)**: Interactive grounding installation built with MediaPipe and TouchDesigner. M.A. thesis, CSULB HXDI (May 2025 to Dec 2025).
+- **[Job Tracker](https://github.com/joshuakim-studio/job-tracker)**: Free macOS app that watches company job boards, shows the openings that fit your rules, and fills in applications the way you choose. v1.0.0 test release for Apple silicon Macs (M1 or newer, macOS 27).
+- **[SomaSpace](https://github.com/joshuakim-studio/SomaSpace)**: Interactive grounding installation built with MediaPipe and TouchDesigner. M.A. thesis, CSULB HXDI (May 2025 to Dec 2025).
 - **[Portfolio](https://www.joshuakim.studio/)**: UX and product design case studies.
-- **Job Tracker**: Open-source macOS job search command center. Coming soon.
 
 ## Links
 
