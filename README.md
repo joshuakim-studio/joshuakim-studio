@@ -2,11 +2,11 @@
 
 **Product Designer · Internal Tools & Workflows** | Southern California
 
-Product designer with an M.A. in Human Experience Design & Interactions (CSULB, May 2026), a B.S. in Computer Engineering, and a B.A. in Graphic Design. Currently Product & UX Designer (Marketing Specialist) at Mignon and Mignon, Inc.
+Product designer with an M.A. in Human Experience Design & Interactions (CSULB, May 2026), a B.S. in Computer Engineering, and a B.A. in Graphic Design. Currently Product Designer, Internal Tools at Mignon and Mignon, Inc.
 
 ## What I build
 
-Daily production automation and human-in-the-loop tools (Python, HTML/CSS, JavaScript, AI-assisted workflows) across ~200 orders/day (~2,000 at peak) for 4 operational roles and 6 engraving stations.
+Daily production automation and human-in-the-loop tools (Python, HTML/CSS, JavaScript, AI-assisted workflows) across ~200 orders/day (~3,000 at peak) for 4 operational roles and 6 engraving stations.
 
 ## Featured work
 
