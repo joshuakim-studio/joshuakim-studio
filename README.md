@@ -17,7 +17,7 @@ Daily production automation and human-in-the-loop tools (Python, HTML/CSS, JavaS
 ## Links
 
 - Portfolio: https://www.joshuakim.studio/
-- Resume: https://drive.google.com/file/d/1D3qYt84cqaL1NFdW_uGwC7vxfpnub55F/view?usp=drivesdk
+- Resume: https://drive.google.com/file/d/1a46ZZLh14tOh6MtC0lpBpGOmH6HjAgVO/view?usp=drivesdk
 - LinkedIn: https://www.linkedin.com/in/joshuakim-uiux/
 - Email: joshua.k.2059@gmail.com
 
